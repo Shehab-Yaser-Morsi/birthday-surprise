@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,
+                   maximum-scale=1.0, user-scalable=no">
+
+    <meta name="theme-color" content="#120914">
+
+    <title>A Special Birthday Surprise ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==================================================
+         BACKGROUND
+    =================================================== -->
+
+    <div class="background"></div>
+
+    <div id="hearts-container"></div>
+
+    <div id="confetti-container"></div>
+
+
+    <!-- ==================================================
+         MUSIC
+    =================================================== -->
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="assets/music/y2mateis-ramy-sabry-kelma_Kc5f8nlo.mp3" type="audio/mp3">
+    </audio>
+
+    <button id="musicButton" class="music-button" aria-label="Music control">
+
+        🎵
+
+    </button>
+
+
+    <!-- ==================================================
+         PROGRESS
+    =================================================== -->
+
+    <div class="progress-container">
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+    </div>
+
+
+    <!-- ==================================================
+         MAIN APP
+    =================================================== -->
+
+    <main id="app">
+
+
+        <!-- ==================================================
+             PAGE 1 - WELCOME
+        =================================================== -->
+
+        <section class="page active" id="page1">
+
+            <div class="page-content">
+
+                <div class="hero-heart">
+                    ❤️
+                </div>
+
+                <span class="eyebrow">
+                    A little surprise for you
+                </span>
+
+                <h1>
+                    Hi
+                    <span class="pink">
+                        Banooty❤️
+                    </span>
+                    👀
+                </h1>
+
+                <p class="subtitle">
+                    بمناسبة ان دا اول عيد ميلاد ليكي واحنا مع بعض فقررت اعملك حاجة مختلفة
+                    <br> يارب تبسطك<br>
+                </p>
+
+                <p class="muted-text">
+                    ❤️ جاهزة نبدأ ؟
+                </p>
+
+                <button class="primary-button" id="startButton">
+
+                    Start The Journey
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 2 - INTRO
+        =================================================== -->
+
+        <section class="page" id="page2">
+
+            <div class="page-content">
+
+                <div class="floating-emoji">
+                    ✨
+                </div>
+
+                <span class="eyebrow">
+                    Just a little moment...
+                </span>
+
+                <h2>
+                    ...قبل ما ابدأ
+                </h2>
+
+                <div class="glass-card">
+
+                    <p>
+                        انهاردا يوم مش زي اي يوم <br> يوم من اهم ايام حياتي <br> دوسي علشان نبدا 👇
+                    </p>
+
+
+
+                </div>
+
+                <button class="primary-button next-button">
+
+                    Continue
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 3 - BIRTHDAY
+        =================================================== -->
+
+        <section class="page" id="page3">
+
+            <div class="page-content">
+
+                <div class="birthday-cake">
+                    🎂
+                </div>
+
+                <span class="eyebrow">
+                    Today is your day
+                </span>
+
+                <h1 class="birthday-title">
+                    Happy Birthday
+                </h1>
+
+                <h2 class="name-title">
+                    Ahoody ❤️
+                </h2>
+                <br>
+                <p>
+                    .😉🥰 يلا بقي خلينا نكمل
+                </p>
+
+                <button class="primary-button next-button">
+
+                    There's More
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 4 - FIRST MESSAGE
+        =================================================== -->
+
+        <section class="page" id="page4">
+
+            <div class="page-content">
+
+                <div class="message-icon">
+                    💌
+                </div>
+
+                <span class="eyebrow">
+                    A message for you
+                </span>
+
+                <h2>
+                    ... ♥️✨الرسالة دي ليكي
+                </h2>
+
+                <div class="typing-card">
+
+                    <p id="typingText"></p>
+
+                </div>
+
+                <button id="typingNext" class="primary-button hidden">
+
+                    Continue
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 5 - MEMORIES
+        =================================================== -->
+
+        <section class="page" id="page5">
+
+            <div class="page-content memories-page">
+
+                <div class="memory-icon">
+                    📸
+                </div>
+
+                <span class="eyebrow">
+                    Little memories
+                </span>
+
+                <h2>
+                    Some Moments ❤️
+                </h2>
+
+                <p>
+                    Every picture has its own story.
+                </p>
+
+
+                <div class="gallery">
+
+    <div class="photo-card">
+        <img
+            src="images/20a0ae2e66147a9b3d7a744e72078dc3.jpg"
+            alt="Memory 1">
+    </div>
+
+    <div class="photo-card">
+        <img
+            src="images/39fbc3459d14f38174a2b1e87f863246.jpg"
+            alt="Memory 2">
+    </div>
+
+    <div class="photo-card">
+        <img
+            src="images/4cb68bbdceb02cbd5302fad846281d45.jpg"
+            alt="Memory 3">
+    </div>
+
+    <div class="photo-card">
+        <img
+            src="images/4d1029ecfa7d77fa2684422a762ba96a.jpg"
+            alt="Memory 4">
+    </div>
+
+</div>
+
+
+<!-- VIDEO OUTSIDE THE GALLERY -->
+
+<div class="memory-video">
+
+    <video width="300px"
+        id="memoryVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto">
+
+        <source
+            src="images/ec6446642091f4089793d9576f95e10e.mp4"
+            type="video/mp4">
+
+        Your browser does not support
+        the video tag.
+
+    </video>
+
+</div>
+
+                <button class="primary-button next-button">
+
+                    Continue
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 6 - GAME
+        =================================================== -->
+
+        <section class="page" id="page6">
+
+            <div class="page-content">
+
+                <div class="game-icon">
+                    🎮
+                </div>
+
+                <span class="eyebrow">
+                    One little question...
+                </span>
+
+                <h2>
+                   👀  يلا بينا نشوف المفاجأه
+                </h2>
+
+                <p>
+                    Choose carefully...
+                </p>
+
+
+                <div class="game-buttons">
+
+                    <button id="yesButton" class="yes-button">
+
+                        YES ❤️
+
+                    </button>
+
+                    <button id="noButton" class="no-button">
+
+                        NO 😢
+
+                    </button>
+
+                </div>
+
+                <p id="gameMessage" class="game-message">
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 7 - MAIN MESSAGE
+        =================================================== -->
+
+        <section class="page" id="page7">
+
+            <div class="page-content">
+
+                <div class="main-heart">
+                    ❤️
+                </div>
+
+                <span class="eyebrow">
+                    Something from the heart
+                </span>
+
+                <h2>
+                   ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+                </h2>
+
+
+                <div class="letter">
+
+                    <p>
+                       23 اغسطس
+                    </p>
+
+                    <p>
+                      
+
+حبيبتي، عمري، وروحي، ورفيقة أيامي وسعادتي ونهاية الدنيا.♥️🫂
+
+كل عام وأنتِ بألف خير، وكل عام وأنتِ الخير لي ولكل أيامي.♥️
+
+بهذا اليوم انولدت أجمل وأحن وأطيب إنسانة بحياتي، الحمد لله على هاليوم، لأن الله رزقني فيك، ورزقني أجمل وأطيب شيء بحياتي.🌑🫂♥️
+
+وأعيش أجمل أيامي وأحلى وأطيب يوم، وكل مرة أشوفك أحس إن الدنيا كلها تهون.
+أنا أكيد فرحان بهذا اليوم، لأنكِ تكبرين سنة، لأن الله كاتب لي إني أكبر وإنتِ معي، وأعيش كل سنة جديدة وإنتِ موجودة بحياتي، وكل يوم معكِ أصبح أجمل من اليوم اللي قبله.👈🏻♥️✨
+
+أنتِ فرحي، وبالحب ساكنة وسط روحي، وأنتِ أجمل هدية وأغلى نعمة صادفتها بقدري. والله ما أشوف بعيني أجمل منك، ولا أقدر أروح أو أعيش من غيرك.♥️🥰
+
+ما خلق الله بعيوني أغلى منك، وأغلى إنسانة بوسط قلبي.♥️👀
+
+أتمنى من الله يحقق لكِ كل أمنياتك، ويحفظ ضحكتك، ويبعد عنك كل شر، وأبقى أشوف ابتسامتك بكل عيد ميلاد وبكل يوم.♥️🫂
+
+عيد ميلاد سعيد يا أجمل إنسانة عرفتها، وكل عام وأنتِ بخير، وأكثر ما أتمنى أن تتحقق كل أمنياتك، وإن شاء الله تبقين لي إلى العمر كله.♥️🫂🫂🫂
+                    </p>
+
+                    
+
+                  
+
+                    <p class="special-line">
+                        Because you deserve
+                        beautiful things. ❤️
+                    </p>
+
+                </div>
+
+
+                <button class="primary-button next-button">
+
+                    I Have One More Thing
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 8 - GIFT
+        =================================================== -->
+
+        <section class="page" id="page8">
+
+            <div class="page-content">
+
+                <span class="eyebrow">
+                    Your surprise is here
+                </span>
+
+                <h2>
+                     🎁 افتحي الهدية 
+                </h2>
+
+                <p>
+                    
+                </p>
+
+
+                <button id="giftButton" class="gift-button">
+
+                    <span class="gift-box">
+                        🎁
+                    </span>
+
+                </button>
+
+
+                <div id="giftResult" class="gift-result hidden">
+
+                    <div class="gift-result-icon">
+                        ✨
+                    </div>
+
+                    <h3>
+                        Surprise! ❤️
+                    </h3>
+
+                    <p>
+                       <br> 22/10/2025 عمري ابتدا من هنا
+                      
+                       <br> 26/10/2025 ❤️ أول كلمه بحبك منك
+                       
+                       <br>  ❤️ ومكملين لينا 305 يوم
+                    </p>
+
+                    <button id="finalButton" class="primary-button">
+
+                        One Last Thing
+
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             PAGE 9 - FINAL
+        =================================================== -->
+
+        <section class="page" id="page9">
+
+            <div class="page-content final-page">
+
+                <div class="final-heart">
+                    ❤️
+                </div>
+
+                <span class="eyebrow">
+                    The end of our little journey
+                </span>
+
+                <h1 class="final-title">
+                    Happy Birthday
+                </h1>
+
+                <h2 class="name-title">
+                    Habibty ❤️🎂
+                </h2>
+
+
+                <div class="final-letter">
+
+                    <p>
+                       <br>  وأخيراً ...♥️ 
+     <br>        بحبك ي احلى دكتوره صيدلانيه ف الدنيا♥️
+     <br>            وكل عام وانتى الى الله اقرب ♥️
+     <br>                      بحبك♥️
+                    </p>
+
+                    
+
+                    
+                   
+
+                </div>
+
+
+                <div class="signature">
+
+                    From,
+                    <span>  Ahmed ❤️</span>
+
+                </div>
+
+
+                <div class="final-actions">
+
+                    <button id="restartButton" class="secondary-button">
+
+                        ↻ Experience Again
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         LIGHTBOX
+    =================================================== -->
+
+    <div id="lightbox" class="lightbox">
+
+        <button id="closeLightbox" class="close-lightbox">
+
+            ×
+
+        </button>
+
+        <img id="lightboxImage" src="" alt="Full size memory">
+
+    </div>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    =================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
